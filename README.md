@@ -61,7 +61,7 @@ superstore-eda/
 ## Running the Notebook Locally
 
 1. Clone the repository
-   git clone https://github.com/YOUR_USERNAME/superstore-eda.git
+   git clone https://github.com/arnanbonny/superstore-eda.git
 
 2. Download the dataset from Kaggle (see data/SOURCE.md for the link)
    and place the CSV in the data/ folder

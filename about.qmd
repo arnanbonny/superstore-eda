@@ -1,0 +1,29 @@
+---
+title: "About"
+---
+
+## Hi, I'm Arnan
+
+I'm a data analyst with a focus on exploratory data analysis, business 
+intelligence, and turning messy real-world data into actionable insights.
+
+This site showcases my Superstore EDA project — an end-to-end analysis 
+that covers deliberate data corruption, a seven-flaw cleaning process, 
+and a business-focused investigation that uncovered $99,000 in structural 
+losses driven by discounting policy.
+
+---
+
+## Links
+
+- 💻 [GitHub](https://github.com/arnanbonny)
+- 📄 [Article](YOUR_MEDIUM_LINK_HERE)
+
+---
+
+## Tools I Used in This Project
+
+- Python (pandas, numpy, matplotlib, seaborn)
+- Jupyter Notebook / Kaggle
+- Quarto
+- GitHub Pages

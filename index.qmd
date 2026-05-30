@@ -1,0 +1,55 @@
+---
+title: "Superstore EDA — Finding $99,000 in Losses Through Data Cleaning and Analysis"
+---
+
+## The Unusual Starting Point
+
+Most Kaggle datasets are clean. Too clean. So instead of working with pristine 
+data, I deliberately corrupted a clean retail dataset with 7 realistic data 
+quality issues — then tried to clean it as if I'd never seen the damage.
+
+Six of the seven I caught. The seventh defeated my cleaning code entirely. And 
+that turned out to be the most interesting thing I learned in the whole project.
+
+Once the data was clean, it told a second story: **nearly 1 in 5 orders was 
+losing money** — and the cause wasn't what I expected.
+
+---
+
+## Key Findings
+
+### 1. The 30% Discount Threshold
+Profit turns negative once discounts exceed 30% — but this threshold varies 
+sharply by category. Furniture breaks at 20%, Technology at 40%, and Office 
+Supplies remains profitable up to 50%. A blanket discount policy applied across 
+all three is costing the business money.
+
+### 2. Tables and Bookcases Are Structural Loss-Makers
+Almost every sub-category is profitable. Two aren't — Tables (-$10,117 total 
+loss, 61.9% loss-making order rate) and Bookcases (-$725, 46.85% loss rate). 
+Both sit inside the Furniture category, dragging its overall performance down 
+while Chairs and Furnishings remain profitable.
+
+### 3. Central Region Is Over-Discounting
+The Central region applies an average discount of 0.24 — more than double the 
+West's 0.11 — resulting in a 31.47% loss-making order rate vs the West's 9.71%. 
+The problem concentrates specifically in Furniture and Office Supplies. Central 
+Technology performs comparably to every other region.
+
+---
+
+## Recommendations
+
+| Priority | Action | Expected Impact |
+|----------|--------|-----------------|
+| 1 | Category-specific discount caps (20% Furniture, 40% Technology, 50% Office Supplies) | Directly addresses the majority of $99,334 in losses |
+| 2 | Reprice or exit Tables and Bookcases | Removes the two only loss-making sub-categories |
+| 3 | Enforce discount discipline in Central region | Reduces 31.47% loss rate in the worst-performing region |
+
+---
+
+## Project Resources
+
+- 📓 [Full Analysis Notebook](superstore_eda.ipynb)
+- 📄 [Read the Article](YOUR_MEDIUM_LINK_HERE)
+- 💻 [GitHub Repository](https://github.com/arnanbonny/superstore-eda)

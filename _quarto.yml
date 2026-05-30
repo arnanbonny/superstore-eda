@@ -1,0 +1,20 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Superstore EDA"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: superstore_eda.ipynb
+        text: Full Notebook
+      - href: about.qmd
+        text: About
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
