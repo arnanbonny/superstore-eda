@@ -4,7 +4,7 @@ title: "About"
 
 ## Hi, I'm Arnan
 
-I'm a data analyst with a focus on exploratory data analysis, business 
+I'm a data science enthusiast with expertise in the retail/financial sector and business 
 intelligence, and turning messy real-world data into actionable insights.
 
 This site showcases my Superstore EDA project — an end-to-end analysis 
